@@ -3,7 +3,8 @@
 #
 # Should you change your keyboard layout some time, delete
 # this file and re-run i3-config-wizard(1).
-#
+
+exec systemctl --user import-environment DISPLAY WAYLAND_DISPLAY SWAYSOCK
 input "type:keyboard" {
     xkb_layout "gb"
     xkb_variant "extd"
@@ -134,8 +135,8 @@ bindsym $mod+a focus parent
 # focus the child container
 #bindsym $mod+d focus child
 
-bindsym Print exec slurp | grim -g - - | xclip -selection clipboard -t image/png -i
-
+# bindsym Print exec slurp | grim -g - - | xclip -selection clipboard -t image/png -i
+bindsym Print exec grim -g "$(slurp)" - | wl-copy --type image/png
 
 # Define names for default workspaces for which we configure key bindings later on.
 # We use variables to avoid repeating the names in multiple places.

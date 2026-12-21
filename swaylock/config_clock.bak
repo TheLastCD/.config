@@ -1,0 +1,56 @@
+# Gruvbox dark - swaylock-effects with floppy background
+image=/home/charlie/.config/swaylock/floppy.png
+scaling=fill
+color=282828
+font=monospace
+font-size=24
+
+ignore-empty-password
+show-failed-attempts
+
+# Indicator and clock
+indicator
+indicator-y-position=620
+indicator-y-position=620
+indicator-idle-visible
+indicator-radius=110
+indicator-thickness=10
+clock
+timestr=%H:%M
+datestr=
+
+# Transparent centre so the hub in the PNG shows through
+inside-color=00000000
+inside-clear-color=00000000
+inside-caps-lock-color=00000000
+inside-ver-color=00000000
+inside-wrong-color=00000000
+
+# Ring (idle colour matches the ring in the PNG)
+ring-color=504945
+ring-clear-color=d79921
+ring-caps-lock-color=fe8019
+ring-ver-color=83a598
+ring-wrong-color=fb4934
+
+# Key highlight and separator
+key-hl-color=b8bb26
+bs-hl-color=fb4934
+caps-lock-key-hl-color=fabd2f
+caps-lock-bs-hl-color=fb4934
+separator-color=00000000
+
+# Text
+text-color=ebdbb2
+text-clear-color=fabd2f
+text-caps-lock-color=fe8019
+text-ver-color=83a598
+text-wrong-color=fb4934
+
+# No line around the ring
+line-color=00000000
+line-clear-color=00000000
+line-caps-lock-color=00000000
+line-ver-color=00000000
+line-wrong-color=00000000
+layout-bg-color=00000000
