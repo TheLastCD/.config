@@ -43,3 +43,4 @@ autostart/*
 Cypress/*
 dconf/*
 htop/*
+ansible_scripts.sh
